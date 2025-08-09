@@ -1,0 +1,11 @@
+# Reports Directory
+
+Generated reports will be stored here by the automation system.
+
+Report types:
+- Weekly performance reports
+- Monthly summaries
+- Content change logs
+- NAP consistency reports
+
+This file ensures the reports directory is tracked in Git.

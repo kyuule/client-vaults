@@ -1,0 +1,11 @@
+# Assets Directory
+
+Shared assets and resources will be stored here.
+
+Asset types:
+- Images and graphics
+- Documents and PDFs
+- Templates and resources
+- Brand assets
+
+This file ensures the assets directory is tracked in Git.

@@ -1,0 +1,11 @@
+# Client Folders
+
+Individual client folders will be created here automatically by the automation system.
+
+Each client folder will contain:
+- client-profile.md
+- reports/ (weekly and monthly reports)
+- content/ (content tracking)
+- assets/ (client-specific files)
+
+This file ensures the clients directory is tracked in Git.

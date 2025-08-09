@@ -1,0 +1,47 @@
+# Obsidian system files
+.obsidian/workspace*
+.obsidian/hotkeys.json
+.obsidian/graph.json
+.obsidian/community-plugins.json
+.obsidian/.DS_Store
+
+# Sensitive client data patterns (customize as needed)
+**/confidential/
+**/private/
+**/*-private.*
+**/*-confidential.*
+**/financial/
+**/contracts/
+
+# Temporary files
+**/.tmp/
+**/tmp/
+*.tmp
+*.temp
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# Log files
+*.log
+logs/
+
+# Large media files (optional - uncomment if needed)
+# **/*.mp4
+# **/*.mov
+# **/*.avi
+# **/*.zip
+# **/*.tar.gz
